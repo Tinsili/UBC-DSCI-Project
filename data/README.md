@@ -1,30 +1,17 @@
 # Data
 
-Put your dataset file(s) in this folder, and fill in the details below. They feed your M1 data context statement and your website's credits.
-
 | | |
 |---|---|
-| **Dataset name** | [name] |
-| **Who collected it, and why** | [organization and purpose] |
-| **Source (link)** | [link to the page you downloaded it from] |
-| **Licence** | [for example, CC BY 4.0, or Public Domain] |
-| **Date downloaded** | [YYYY-MM-DD] |
-| **Shape** | [rows × attributes, combined across files] |
+| **Dataset name** | 2022 Survey of Consumer Finances (SCF), Full Public Data Set — Main Survey Data |
+| **Who collected it, and why** | Sponsored by the Federal Reserve Board in cooperation with the IRS Statistics of Income Division, with data collected by NORC at the University of Chicago, to study U.S. families’ financial circumstances and inform research and policy. |
+| **Source (link)** | https://www.federalreserve.gov/econres/scf_2022.htm |
+| **Licence** | Public domain; please credit the Federal Reserve Board. See https://www.federalreserve.gov/disclaimer.htm. |
+| **Date downloaded** | 2026/10/10 |
+| **Shape** | 22,975 rows × 5,473 attributes in the original data; 24 attributes selected for our EDA. |
 
 ## Files
 
 | File | What it contains |
 |---|---|
-| [file name] | [one line] |
-
-## Size
-
-- **Under 50 MB:** commit the file to this folder.
-- **50 MB or more:** don't commit it. Add the file name to `.gitignore`, and write the exact steps to get it below, so a teammate or TA can reproduce your work.
-- **Never use Git LFS.**
-
-[If your data isn't committed: write the download link and steps here.]
-
-## Changes you made to the data
-
-Don't edit the original file. If you clean or reshape the data, do it in a notebook, and list what you changed here (for example, "Dropped 12 rows with impossible negative prices, see `m1/eda.ipynb`").
+| `SCF2022DTA.zip` | Compressed Stata Main Survey Data, containing five imputation records per family. |
+| `SCF2022CODEBOOK.txt` | Official documentation describing variables, response codes, survey structure, and imputation. |
