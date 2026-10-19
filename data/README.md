@@ -1,5 +1,6 @@
 # Data
 
+| | |
 |---|---|
 | **Dataset name** | 2022 Survey of Consumer Finances (SCF), Full Public Data Set — Main Survey Data |
 | **Who collected it, and why** | Sponsored by the Federal Reserve Board in cooperation with the IRS Statistics of Income Division, with data collected by NORC at the University of Chicago, to study U.S. families’ financial circumstances and inform research and policy. |
