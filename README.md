@@ -1,24 +1,23 @@
-# [Team name]: [Working title of your story]
+# Bgroup09: Household Financial Well-Being Across Life Stages
 
-DSCI 320, 2026W1 · Lab section: [L1X]
-
-> Fill in everything in [square brackets] and delete this line.
+DSCI 320, 2026W1 · Lab section: L1B
 
 ## Team
 
 | Member | GitHub username | Chapter | Analytic question |
 |---|---|---|---|
-| [Name] | [username] | 1 | [Added at M2] |
-| [Name] | [username] | 2 | [Added at M2] |
-| [Name] | [username] | 3 | [Added at M2] |
+| Frederick Song | [username] |   | [Added at M2] |
+| Ruihua Shen | [username] |   | [Added at M2] |
+| Yixuan Huang | [username] |   | [Added at M2] |
+| Jiaming Bi | [username] |   | [Added at M2] |
 
 Add or delete rows so there is one per member. Chapter numbers set the order of your chapters, and your file names use them (for example, `m3/chapter2.ipynb`).
 
 ## Dataset
 
-- **Name:** [dataset name]
-- **Source:** [link]
-- **Licence:** [for example, CC BY 4.0]
+- **Name:** 2022 Survey of Consumer Finances (SCF), Full Public Data Set — Main Survey Data
+- **Source:** https://www.federalreserve.gov/econres/scf_2022.htm
+- **Licence:** Public domain. Source attribution to the Federal Reserve Board is requested. See https://www.federalreserve.gov/disclaimer.htm.
 
 The full details go in `data/README.md`.
 
