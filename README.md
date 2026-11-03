@@ -27,8 +27,6 @@ Our audience is nonprofit financial educators who support U.S. adults and unders
 
 Each chapter addresses a question from our M1 ranked feasibility list, with its rating recorded in the team table above.
 
----
-
 ## Where things go
 
 | Folder | What goes in it | Milestone |
