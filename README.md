@@ -11,8 +11,6 @@ DSCI 320, 2026W1 · Lab section: L1B
 | Yixuan Huang | [username] | 3 | How does the share of families reporting spending above income vary by regular monthly saving behaviour? | Feasible |
 | Frederick Song | [username] | 4 | How does the share rating retirement income as low (1 or 2 out of 5) vary by reference-person age group and IRA/Keogh account ownership? | Feasible with caveat |
 
-Add or delete rows so there is one per member. Chapter numbers set the order of your chapters, and your file names use them (for example, `m3/chapter2.ipynb`).
-
 ## Dataset
 
 - **Name:** 2022 Survey of Consumer Finances (SCF), Full Public Data Set — Main Survey Data
