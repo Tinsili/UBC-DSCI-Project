@@ -6,10 +6,10 @@ DSCI 320, 2026W1 · Lab section: L1B
 
 | Member | GitHub username | Chapter | Analytic question | M1 feasibility rating |
 |---|---|---|---|---|
-| Jiaming Bi | [username] | 1 | Among families with a recorded current-home acquisition year and positive home value, how does the share with an outstanding first-mortgage balance vary across home-acquisition cohorts? | Feasible with caveat |
-| Ruihua Shen | [username] | 2 | How does the share of families reporting regular monthly saving vary by reference-person age group? | Feasible |
-| Yixuan Huang | [username] | 3 | How does the share of families reporting spending above income vary by regular monthly saving behaviour? | Feasible |
-| Frederick Song | [username] | 4 | How does the share rating retirement income as low (1 or 2 out of 5) vary by reference-person age group and IRA/Keogh account ownership? | Feasible with caveat |
+| Jiaming Bi | bjiaming | 1 | Among families with a recorded current-home acquisition year and positive home value, how does the share with an outstanding first-mortgage balance vary across home-acquisition cohorts? | Feasible with caveat |
+| Ruihua Shen | rshen23 | 2 | How does the share of families reporting regular monthly saving vary by reference-person age group? | Feasible |
+| Yixuan Huang | hyixuan1 | 3 | How does the share of families reporting spending above income vary by regular monthly saving behaviour? | Feasible |
+| Frederick Song | fredsong | 4 | How does the share rating retirement income as low (1 or 2 out of 5) vary by reference-person age group and IRA/Keogh account ownership? | Feasible with caveat |
 
 ## Dataset
 
