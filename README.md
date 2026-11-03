@@ -4,12 +4,12 @@ DSCI 320, 2026W1 · Lab section: L1B
 
 ## Team
 
-| Member | GitHub username | Chapter | Analytic question |
-|---|---|---|---|
-| Frederick Song | [username] |   | [Added at M2] |
-| Ruihua Shen | [username] |   | [Added at M2] |
-| Yixuan Huang | [username] |   | [Added at M2] |
-| Jiaming Bi | [username] |   | [Added at M2] |
+| Member | GitHub username | Chapter | Analytic question | M1 feasibility rating |
+|---|---|---|---|---|
+| Jiaming Bi | [username] | 1 | Among families with a recorded current-home acquisition year and positive home value, how does the share with an outstanding first-mortgage balance vary across home-acquisition cohorts? | Feasible with caveat |
+| Ruihua Shen | [username] | 2 | How does the share of families reporting regular monthly saving vary by reference-person age group? | Feasible |
+| Yixuan Huang | [username] | 3 | How does the share of families reporting spending above income vary by regular monthly saving behaviour? | Feasible |
+| Frederick Song | [username] | 4 | How does the share rating retirement income as low (1 or 2 out of 5) vary by reference-person age group and IRA/Keogh account ownership? | Feasible with caveat |
 
 Add or delete rows so there is one per member. Chapter numbers set the order of your chapters, and your file names use them (for example, `m3/chapter2.ipynb`).
 
@@ -23,7 +23,11 @@ The full details go in `data/README.md`.
 
 ## Story question
 
-[Added at M2: quote the exact question from your M1 feasibility list, with its rating.]
+How do saving behaviour, spending above income, mortgage exposure, and perceived retirement-income adequacy vary across U.S. families?
+
+Our audience is nonprofit financial educators who support U.S. adults and understand basic saving, borrowing, and retirement concepts, but are unfamiliar with SCF survey variables and weights. The chapters provide descriptive comparisons that can inform educational examples and further discussion.
+
+Each chapter addresses a question from our M1 ranked feasibility list, with its rating recorded in the team table above.
 
 ---
 
