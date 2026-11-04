@@ -3,7 +3,7 @@
 <!-- Each student writes their own during Lab 9. Save it as m3/feedback-request-<firstname>.md. Replace every [bracketed] prompt. -->
 
 **From:** Jiaming Bi, Chapter 1
-**To:** Federick Song
+**To:** Frederick Song
 **Feedback on:** Both
 
 ## I want feedback on
