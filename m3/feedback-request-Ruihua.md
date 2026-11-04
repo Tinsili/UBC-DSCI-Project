@@ -21,8 +21,7 @@
 
 <!-- At least one thing you've settled or are deliberately leaving for later. -->
 
-- [The analytic question and data source; those are set. 
-     The chart compares X42001-weighted regular monthly saving shares (X3020 = 1) across the six X14 age groups.]
+- The analytic question and data source; those are set. The chart compares X42001-weighted regular monthly saving shares (X3020 = 1) across the six X14 age groups.
 
 ## Dates
 
@@ -31,4 +30,4 @@
 
 ## How to reply
 
-Use our team's feedback format (Please reply in our WeChat group chat) and answer my questions first.
+Please reply in our WeChat group chat.
