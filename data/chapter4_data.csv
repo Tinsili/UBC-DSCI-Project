@@ -1,0 +1,90 @@
+view,age_group,ira_keogh_ownership,home_acquisition_cohort,low_rating_share,gap_pp
+main,18–34,With IRA/Keogh,All cohorts,0.12178218296467773,24.132194323418993
+main,18–34,Without IRA/Keogh,All cohorts,0.36310412619886767,24.132194323418993
+main,35–44,With IRA/Keogh,All cohorts,0.1801479065697118,23.85874681030736
+main,35–44,Without IRA/Keogh,All cohorts,0.4187353746727854,23.85874681030736
+main,45–54,With IRA/Keogh,All cohorts,0.13627627276564386,28.12824024337241
+main,45–54,Without IRA/Keogh,All cohorts,0.41755867519936796,28.12824024337241
+main,55–64,With IRA/Keogh,All cohorts,0.14399028274478726,26.06535797920885
+main,55–64,Without IRA/Keogh,All cohorts,0.4046438625368758,26.06535797920885
+main,65–74,With IRA/Keogh,All cohorts,0.10445411812050562,25.946553173791653
+main,65–74,Without IRA/Keogh,All cohorts,0.3639196498584221,25.946553173791653
+main,75+,With IRA/Keogh,All cohorts,0.07449194057832045,18.11481453959269
+main,75+,Without IRA/Keogh,All cohorts,0.25564008597424737,18.11481453959269
+dashboard_view1,18–34,With IRA/Keogh,All cohorts,0.12047892575541479,15.996069396550993
+dashboard_view1,18–34,Without IRA/Keogh,All cohorts,0.28043961972092474,15.996069396550993
+dashboard_view1,35–44,With IRA/Keogh,All cohorts,0.1330365667393178,16.00330571169882
+dashboard_view1,35–44,Without IRA/Keogh,All cohorts,0.293069623856306,16.00330571169882
+dashboard_view1,45–54,With IRA/Keogh,All cohorts,0.12384978918346348,20.21685088628367
+dashboard_view1,45–54,Without IRA/Keogh,All cohorts,0.32601829804630017,20.21685088628367
+dashboard_view1,55–64,With IRA/Keogh,All cohorts,0.1270840781732013,18.168050149412764
+dashboard_view1,55–64,Without IRA/Keogh,All cohorts,0.30876457966732895,18.168050149412764
+dashboard_view1,65–74,With IRA/Keogh,All cohorts,0.09699379844428475,17.750763293458228
+dashboard_view1,65–74,Without IRA/Keogh,All cohorts,0.274501431378867,17.750763293458228
+dashboard_view1,75+,With IRA/Keogh,All cohorts,0.08110179610593193,14.561537478248257
+dashboard_view1,75+,Without IRA/Keogh,All cohorts,0.2267171708884145,14.561537478248257
+dashboard_view2_all,All ages,All ownership groups,Through 1989,0.2130326242187218,
+dashboard_view2_all,All ages,All ownership groups,1990–1999,0.18929132299369572,
+dashboard_view2_all,All ages,All ownership groups,2000–2009,0.19743712257025905,
+dashboard_view2_all,All ages,All ownership groups,2010–2019,0.23281437567031152,
+dashboard_view2_all,All ages,All ownership groups,2020–2022,0.21134478775977458,
+dashboard_view2_selected,18–34,With IRA/Keogh,Through 1989,,
+dashboard_view2_selected,18–34,With IRA/Keogh,1990–1999,,
+dashboard_view2_selected,18–34,With IRA/Keogh,2000–2009,,
+dashboard_view2_selected,18–34,With IRA/Keogh,2010–2019,0.19295559341663507,
+dashboard_view2_selected,18–34,With IRA/Keogh,2020–2022,0.05429563840452678,
+dashboard_view2_selected,18–34,Without IRA/Keogh,Through 1989,,
+dashboard_view2_selected,18–34,Without IRA/Keogh,1990–1999,,
+dashboard_view2_selected,18–34,Without IRA/Keogh,2000–2009,,
+dashboard_view2_selected,18–34,Without IRA/Keogh,2010–2019,0.273811163961983,
+dashboard_view2_selected,18–34,Without IRA/Keogh,2020–2022,0.28626350455379934,
+dashboard_view2_selected,35–44,With IRA/Keogh,Through 1989,,
+dashboard_view2_selected,35–44,With IRA/Keogh,1990–1999,,
+dashboard_view2_selected,35–44,With IRA/Keogh,2000–2009,0.28837521616890316,
+dashboard_view2_selected,35–44,With IRA/Keogh,2010–2019,0.14758798748611374,
+dashboard_view2_selected,35–44,With IRA/Keogh,2020–2022,0.017937954290418893,
+dashboard_view2_selected,35–44,Without IRA/Keogh,Through 1989,,
+dashboard_view2_selected,35–44,Without IRA/Keogh,1990–1999,0.0,
+dashboard_view2_selected,35–44,Without IRA/Keogh,2000–2009,0.21484273352010236,
+dashboard_view2_selected,35–44,Without IRA/Keogh,2010–2019,0.28381138953235724,
+dashboard_view2_selected,35–44,Without IRA/Keogh,2020–2022,0.3478590222022607,
+dashboard_view2_selected,45–54,With IRA/Keogh,Through 1989,1.0,
+dashboard_view2_selected,45–54,With IRA/Keogh,1990–1999,0.0,
+dashboard_view2_selected,45–54,With IRA/Keogh,2000–2009,0.09917972874074772,
+dashboard_view2_selected,45–54,With IRA/Keogh,2010–2019,0.1877343884576757,
+dashboard_view2_selected,45–54,With IRA/Keogh,2020–2022,0.028264075030760595,
+dashboard_view2_selected,45–54,Without IRA/Keogh,Through 1989,,
+dashboard_view2_selected,45–54,Without IRA/Keogh,1990–1999,0.5497942564737244,
+dashboard_view2_selected,45–54,Without IRA/Keogh,2000–2009,0.3027965385116008,
+dashboard_view2_selected,45–54,Without IRA/Keogh,2010–2019,0.3072952697425987,
+dashboard_view2_selected,45–54,Without IRA/Keogh,2020–2022,0.3078121752113316,
+dashboard_view2_selected,55–64,With IRA/Keogh,Through 1989,0.15413665077105315,
+dashboard_view2_selected,55–64,With IRA/Keogh,1990–1999,0.1451677262131481,
+dashboard_view2_selected,55–64,With IRA/Keogh,2000–2009,0.08942242665351892,
+dashboard_view2_selected,55–64,With IRA/Keogh,2010–2019,0.11259745268402432,
+dashboard_view2_selected,55–64,With IRA/Keogh,2020–2022,0.23680188845996536,
+dashboard_view2_selected,55–64,Without IRA/Keogh,Through 1989,0.39748191652681963,
+dashboard_view2_selected,55–64,Without IRA/Keogh,1990–1999,0.194031634661799,
+dashboard_view2_selected,55–64,Without IRA/Keogh,2000–2009,0.28650247785037475,
+dashboard_view2_selected,55–64,Without IRA/Keogh,2010–2019,0.36741788383428065,
+dashboard_view2_selected,55–64,Without IRA/Keogh,2020–2022,0.3146408168782765,
+dashboard_view2_selected,65–74,With IRA/Keogh,Through 1989,0.046042581860442015,
+dashboard_view2_selected,65–74,With IRA/Keogh,1990–1999,0.13448744009431696,
+dashboard_view2_selected,65–74,With IRA/Keogh,2000–2009,0.09224018535327809,
+dashboard_view2_selected,65–74,With IRA/Keogh,2010–2019,0.1120943051128781,
+dashboard_view2_selected,65–74,With IRA/Keogh,2020–2022,0.07262034892054803,
+dashboard_view2_selected,65–74,Without IRA/Keogh,Through 1989,0.23946755421547045,
+dashboard_view2_selected,65–74,Without IRA/Keogh,1990–1999,0.2972860428534866,
+dashboard_view2_selected,65–74,Without IRA/Keogh,2000–2009,0.32717826607749706,
+dashboard_view2_selected,65–74,Without IRA/Keogh,2010–2019,0.27157904722943277,
+dashboard_view2_selected,65–74,Without IRA/Keogh,2020–2022,0.18428954886874577,
+dashboard_view2_selected,75+,With IRA/Keogh,Through 1989,0.13353319501589386,
+dashboard_view2_selected,75+,With IRA/Keogh,1990–1999,0.02240290275153593,
+dashboard_view2_selected,75+,With IRA/Keogh,2000–2009,0.003346552477287617,
+dashboard_view2_selected,75+,With IRA/Keogh,2010–2019,0.09526834267858209,
+dashboard_view2_selected,75+,With IRA/Keogh,2020–2022,0.0,
+dashboard_view2_selected,75+,Without IRA/Keogh,Through 1989,0.3124750176011625,
+dashboard_view2_selected,75+,Without IRA/Keogh,1990–1999,0.09484195764726558,
+dashboard_view2_selected,75+,Without IRA/Keogh,2000–2009,0.16150750990158272,
+dashboard_view2_selected,75+,Without IRA/Keogh,2010–2019,0.17154498393013198,
+dashboard_view2_selected,75+,Without IRA/Keogh,2020–2022,0.2980419459182165,
