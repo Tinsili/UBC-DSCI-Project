@@ -1,0 +1,65 @@
+---
+title: "Regular Saving Groups doubles when Household Spending is less than Income"
+subtitle: "Chapter 3 · Saving Behaviour and Spending VS Income· Yixuan Huang"
+format:
+  html:
+    embed-resources: false
+---
+::: {.transition-callout}
+**From Chapter 2(Saving Behaviour) to Chapter 3:** In Chapter 2, the broader household financial pressures and asset accumulation across U.S. families is examined, a critical behavioral question remains: *Do budgeting habits translate into consistent monthly saving?* In Chapter 3, we investigate how household spending-to-income balance and pre-tax family income shape regular saving discipline—setting the stage for our next chapter on long-term retirement account participation (with IRAs or Keoghs account or not).
+:::
+## Spending discipline doubles regular saving, yet one-third still fall short.
+
+Across U.S. households in the 2022 Survey of Consumer Finances (SCF), maintaining spending below annual income significantly increases the likelihoods of saving regularly. However, living within one's means does not automatically guarantee consistent saving behavior.
+
+::: {#chart1}
+:::
+
+*Figure 1: Share of U.S. households by saving habit across spending-to-income groups (n = 22,975 households, SCF 2022). Among households whose spending stays below income, 64% save regularly which is more than double the 31% rate among overspending households, yet 35% still save only irregularly or inconsistently.*
+
+---
+
+## Higher family income separates regular savers from irregular savers
+
+To understand why 35% of under-spending households still fail to save regularly, we introduce the pre-tax annual family income (`Family_Income`) across each spending tier group. Within every budgeting category, financial capacity draws a clear boundary between consistent savers and non-savers.
+
+::: {#chart2}
+:::
+
+*Figure 2: Distribution of pre-tax annual family income by spending status and saving habit, excluding the top 5% extreme income outliers (n = 21,826 of 22,975 households, capped at the 95th percentile). Within every spending tier, median family income follows a strict hierarchy—Regular Saving > Irregular / Unknown > No Saving—showing that low-income households remain constrained by limited financial surplus even when spending stays below income.*
+
+---
+
+# Interactive Exploration: Bridging Spending Habits to Retirement Accounts
+
+::: {.callout-tip icon="false"}
+### Exploration Guide
+Use the linked dashboard below to explore how household budgeting interacts with long-term retirement account ownership (`IRA / Keogh`), bridging directly into  chapter 4 with focus on retirement income adequacy.
+
+**Inspection Question:** *Within each household spending tier group, how much does holding an IRA or Keogh account increase the likelihood of saving regularly?*
+
+**How to Interact:** Click any spending tier bar on the left chart (currently pre-selected on **Spending < Income**) to filter the regular saving rate comparison on the right.
+:::
+
+::: {#dashboard}
+:::
+
+*Figure 3: Interactive linked view of household spending tiers and regular saving rates by IRA/Keogh ownership (n = 22,975 households, SCF 2022). Clicking a spending tier on the left updates the subgroup regular saving rates and median income tooltips on the right.*
+
+### Chapter Takeaway & Looking Ahead
+
+Taken together, these findings demonstrate that regular saving is shaped by both **short-term cash-flow discipline** and **long-term structural capacity**. Keeping household spending below income roughly doubles the likelihood of saving regularly, while higher household income and participation in dedicated retirement accounts (such as IRAs and Keoghs) provide critical financial buffers that sustain saving consistency even when day-to-day budgets tighten.
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const opts = { renderer: 'svg', actions: false };
+    vegaEmbed('#chart1', './charts/chapter3_chart1.json', opts).catch(console.error);
+    vegaEmbed('#chart2', './charts/chapter3_chart2.json', opts).catch(console.error);
+    vegaEmbed('#dashboard', './charts/chapter3_dashboard.json', opts).catch(console.error);
+  });
+</script>
