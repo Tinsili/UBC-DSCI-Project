@@ -1,0 +1,75 @@
+---
+title: "IRA/Keogh Gaps Persist Across Ages, but Depend on the Families Being Compared"
+format:
+  html:
+    embed-resources: true
+---
+
+<!-- Filled from finding-01.qmd in the supplied Martini template. -->
+
+Frederick Song: Chapter 4
+
+**Analytic Question:** How does the share of families rating retirement income as low (1 or 2 out of 5) vary by age group, IRA/Keogh ownership, and home-acquisition cohort?
+
+The preceding chapter examined reported saving behaviour. This chapter compares families’ assessments of the retirement income they receive or expect to receive. These are subjective ratings, rather than an objective measure of retirement readiness.
+
+## Low Ratings Are More Common Without IRA/Keogh in Every Age Group
+
+Each age group has two points: one for each IRA group’s low-rating share. Their shared height shows the ownership gap. Thin horizontal lines connect the two IRA groups within an age group; they do not trace families across ages.
+
+<div id="chart1"></div>
+
+*Figure 4.1: The low-rating share is higher without IRA/Keogh in every age group, with the largest gap at ages 45–54 (28.1 pp) and the smallest at ages 75+ (18.1 pp). The gap axis is enlarged to 16–30 pp.*
+
+## Cohort Differences Depend on Age Group
+
+The cohort analysis includes families with a recorded acquisition year for their current property and a positive recorded property value. Age is the respondent’s age at the 2022 interview, not age at acquisition. Cohort names, values, and group counts are available on hover. Blank combinations remain missing.
+
+<div id="chart2"></div>
+
+*Figure 4.2: The 2010s gap is smaller than the 2000s gap at ages 45–54 (12.0 versus 20.4 pp), but larger at ages 55–64 (25.5 versus 19.7 pp). Paired estimates are available for 24 of 30 age–cohort cells; the 55.0 pp estimate includes as few as 14 families without IRA/Keogh.*
+
+## The Recorded-Home Subset Has a Smaller Ownership Gap at Every Age
+
+Both axes now show the same directly interpretable measure: the low-rating share without IRA minus the share with IRA, in percentage points. Points below the equal-gap line indicate a smaller gap in the subset. Colors identify respondent age groups in this figure.
+
+<div id="chart3"></div>
+
+*Figure 4.3: The subset ownership gap is smaller at all six ages, by 3.6–8.2 pp; at ages 35–44, it is 16.0 pp versus 23.9 pp in all families. Both axes show 14–30 pp with identical physical scales.*
+
+These comparisons qualify the population to which the cohort findings apply. They do not establish an effect of acquiring a home or holding an IRA/Keogh.
+
+## Within Age Groups, Do Larger Cohort Gaps Reflect Higher Low-Rating Shares Without IRA/Keogh, Lower Shares With It, or Both?
+
+This dashboard bridges to Jiaming’s chapter through home-acquisition cohorts. Select an age, then click a cohort’s bar. The detail view compares its complete rating distribution with the fixed 2010–2019 reference, allowing both distributions to be inspected together.
+
+<div id="chart4"></div>
+
+At ages 55–64, the 1990s cohort has a smaller low-rating gap than the 2010s reference (4.9 versus 25.5 pp), yet a larger absolute difference at rating 5 (27.3 versus 13.6 pp). A low-rating total therefore does not describe the whole distribution.
+
+† indicates fewer than 30 unweighted families in that IRA group in at least one implicate. It is a reading cue, not a statistical test. Missing paired estimates remain missing. Differences consistently use without IRA minus with IRA, so rating-5 differences can be negative. Percentages and differences are rounded separately after calculation.
+
+Source: Federal Reserve, 2022 Survey of Consumer Finances. Weighted shares are calculated within each of five implicates and then averaged. Cohorts are separate groups observed in 2022, not changes in the same families over time.
+
+<script>
+  vegaEmbed('#chart1', './charts/chapter4_chart1.json', {
+    renderer: 'svg',
+    actions: false,
+  })
+
+  vegaEmbed('#chart2', './charts/chapter4_chart2.json', {
+    renderer: 'svg',
+    actions: false,
+  })
+
+  vegaEmbed('#chart3', './charts/chapter4_chart3.json', {
+    renderer: 'svg',
+    actions: false,
+  })
+
+  vegaEmbed('#chart4', './charts/chapter4_dashboard.json', {
+    renderer: 'svg',
+    actions: false,
+  })
+
+</script>
