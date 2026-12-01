@@ -52,22 +52,22 @@ At ages 55–64, the 1990s cohort has a smaller low-rating gap than the 2010s re
 Source: Federal Reserve, 2022 Survey of Consumer Finances. Weighted shares are calculated within each of five implicates and then averaged. Cohorts are separate groups observed in 2022, not changes in the same families over time.
 
 <script>
-  vegaEmbed('#chart1', './charts/chapter4_chart1.json', {
+  vegaEmbed('#chart1', '../charts/chapter4_chart1.json', {
     renderer: 'svg',
     actions: false,
   })
 
-  vegaEmbed('#chart2', './charts/chapter4_chart2.json', {
+  vegaEmbed('#chart2', '../charts/chapter4_chart2.json', {
     renderer: 'svg',
     actions: false,
   })
 
-  vegaEmbed('#chart3', './charts/chapter4_chart3.json', {
+  vegaEmbed('#chart3', '../charts/chapter4_chart3.json', {
     renderer: 'svg',
     actions: false,
   })
 
-  vegaEmbed('#chart4', './charts/chapter4_dashboard.json', {
+  vegaEmbed('#chart4', '../charts/chapter4_dashboard.json', {
     renderer: 'svg',
     actions: false,
   })
