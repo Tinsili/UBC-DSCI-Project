@@ -1,0 +1,84 @@
+---
+title: "Outstanding first mortgages are more common among recent homebuyers and younger families"
+---
+
+<!-- TODO: Copy and Paste this template for other findings -->
+
+<script>
+    // TODO: Update the JSON file paths to match your exported Altair/Vega-Lite chart specifications
+    vegaEmbed('#chart1', './charts/chapter1_chart1.json', {
+        renderer: 'svg',
+        actions: false,
+    })
+
+    vegaEmbed('#chart2', './charts/chapter1_chart2.json', {
+        renderer: 'svg',
+        actions: false,
+    })
+
+    vegaEmbed('#chart3', './charts/chapter1_dashboard.json', {
+        renderer: 'svg',
+        actions: false,
+    })
+</script>
+Built for nonprofit financial educators · 2022 Survey of Consumer Finances (n = 2,971 eligible families; 14,855 imputed records) · Martini Glass chapter
+
+From Chapter 4 (Retirement Income Adequacy) → Chapter 1
+
+Chapter 4 explores retirement income adequacy across home-acquisition cohorts. Using the same five home-acquisition cohorts (X720), Chapter 1 examines how outstanding first-mortgage shares vary across acquisition cohorts and age groups.
+
+## How to read this chapter (plain-English guide)
+
+**Home-acquisition cohort (X720)** The year a family acquired its current primary residence. Families are divided into five groups: 1989 or earlier, 1990–1999, 2000–2009, 2010–2019, and 2020–2022.
+
+**Outstanding first mortgage (X805)** Families are divided into two groups: outstanding first mortgage (remaining balance greater than zero) and no outstanding first mortgage (remaining balance equal to zero).
+
+**Respondent age group (X14)** The age of the survey respondent, divided into six groups: 18–34, 35–44, 45–54, 55–64, 65–74, and 75+.
+
+**Survey weights (X42001)** Each family in the survey represents a different number of U.S. families. Survey weights are used to account for these differences when calculating percentages.
+
+**Weighted mortgage share** The sum of survey weights for families with an outstanding first mortgage divided by the sum of survey weights for all families in the same group. In this chapter, mortgage exposure refers to having an outstanding first mortgage, not the amount of mortgage debt.
+
+$$
+\text{Weighted mortgage share} =
+\frac{\text{Sum of weights of families with an outstanding first mortgage}}
+{\text{Sum of weights of all families in the group}}
+\times 100\%
+$$
+
+**Weighted cohort share** The sum of survey weights for families in a particular home-acquisition cohort divided by the sum of survey weights for all eligible families. It shows the relative size of each cohort and is represented by the column width and bottom percentages in Figure 1.
+
+**Weighted joint share** The sum of survey weights for families belonging to a specific combination of categories divided by the total survey weights of the relevant group. In Figure 1, it shows the weighted share of all eligible families belonging to a particular acquisition cohort and mortgage status, represented by the area of each rectangle. In Dashboard View 3, it shows the weighted share of families with a particular combination of mortgage and saving status within the selected age group and acquisition cohort.
+
+**Regular monthly saving (X3020)** Families are divided into two groups: regular monthly saving and not reporting regular monthly saving. This attribute is introduced in the dashboard. Not reporting regular monthly saving does not mean that a family never saves.
+
+**Percentage point difference (pp)** The mortgage share of families not reporting regular monthly saving minus the mortgage share of families reporting regular monthly saving. A positive value means the first group has a higher mortgage share, while a negative value means the second group has a higher mortgage share.
+
+**Sample size** Groups with fewer than 10 families are not shown with percentages, while groups with 10–29 families are marked with †. Group sizes are based on the minimum number of families across the five imputed versions of the data.
+
+<div id="chart1"></div>
+*Figure 1: The weighted share of families with an outstanding first mortgage ranges from 21.0% in the earliest acquisition cohort (1989 or earlier) to 86.6% in the most recent cohort (2020–2022). The analysis includes 2,971 of the 4,595 families in the 2022 SCF.*
+
+Although the 2020–2022 cohort has the highest mortgage share (86.6%), the 2010–2019 cohort has the largest blue area because of its larger cohort size. Families in the 2010–2019 cohort with an outstanding first mortgage account for 29.3% of all eligible families after weighting, compared with 15.1% for the 2020–2022 cohort. This shows that a higher mortgage share does not necessarily mean a larger number of families with outstanding mortgages. For nonprofit financial educators, considering both mortgage share and cohort size can help identify which groups to target when planning mortgage management and budgeting programs.
+
+
+<div id="chart2"></div>
+*Figure 2: Among families who acquired their homes in 2010–2019, the weighted mortgage share is 85.6% for respondents aged 18–34, compared with 44.7% for those aged 75+. Mortgage shares are displayed for 24 of the 30 possible age and acquisition cohort combinations, as four have no observations and two have insufficient sample sizes.*
+
+While Figure 1 shows differences in mortgage exposure across home-acquisition cohorts, Figure 2 shows that these differences also exist across age groups within the same cohort. For example, among families who acquired their homes in 2000–2009, the weighted mortgage share is 76.1% for respondents aged 35–44, compared with 40.1% for those aged 75+. This suggests that acquisition year alone does not fully describe differences in mortgage exposure. For nonprofit financial educators, considering both age and acquisition year can help tailor mortgage management and budgeting programs to families at different stages of life.
+
+**From Chapter 1 → Chapter 2 (Regular Monthly Saving)**
+
+Younger families generally have higher mortgage shares than older families, even within the same home-acquisition cohort, but this does not tell us whether they are able to save regularly each month. Chapter 2 builds on this finding by using the same six age groups (X14) as the bridge to examine how regular monthly saving differs across age groups and income bands.
+
+## Interactive dashboard: Mortgage exposure and regular monthly saving
+
+This dashboard allows readers to select an age group and a home-acquisition cohort to compare weighted mortgage shares by regular monthly saving status (X3020), bridging to Chapter 2 (Regular Monthly Saving by Age and Income).
+
+**Key pattern to test:** Families reporting regular monthly saving do not always have lower mortgage shares. Among respondents aged 55–64, the mortgage share is higher for families not reporting regular saving in the 2010–2019 cohort (72.9% vs. 63.6%), but this pattern is reversed in the 2020–2022 cohort (68.2% vs. 79.2%).
+
+<div id="chart3"></div>
+
+View 1 shows that younger families generally have higher mortgage shares than older families. In View 2, the difference in mortgage shares between the two saving groups varies in both magnitude and direction across age groups and home-acquisition cohorts. There is no consistent pattern indicating that regular savers always have higher or lower mortgage shares.
+
+Unlike the first two views, View 3 shows the weighted joint shares of four combinations of mortgage and saving status. Among respondents aged 65–74 in the 2010–2019 cohort, the largest group consists of families with no outstanding first mortgage who do not report regular monthly saving (31.3%), followed by families with an outstanding first mortgage who do not report regular monthly saving (29.1%). Together, these two groups account for approximately 60.4% of all selected families after weighting. This additional view reveals that, within the selected group, families not reporting regular saving represent a larger weighted share without an outstanding first mortgage than with one. For nonprofit financial educators, this highlights the importance of considering saving behavior rather than mortgage status alone when identifying target groups for regular saving programs.
