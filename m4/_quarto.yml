@@ -1,0 +1,41 @@
+project:
+  type: website
+  output-dir: ../docs
+  lib-dir: shared_site_libs
+  render:
+    - index.qmd
+    - limitations.qmd
+    - reference.qmd
+
+website:
+  title: "Household Financial Well-Being Across Life Stages"
+  sidebar:
+    style: "docked"
+    search: false
+    contents:
+      - text: "Introduction"
+        href: index.qmd
+      - section: "Findings"
+        contents:
+          - text: "Ch 1: Mortgage Exposure"
+            href: finding-01.html
+          - text: "Ch 2: Regular Saving"
+            href: finding-02.html
+          - text: "Ch 3: Spending Balance"
+            href: finding-03.html
+          - text: "Ch 4: Retirement Adequacy"
+            href: finding-04.html
+      - text: "Limitations"
+        href: limitations.qmd
+      - text: "References & Sources"
+        href: reference.qmd
+
+format:
+  html:
+    theme: [cosmo]
+    toc: false
+    include-in-header:
+      - text: |
+          <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+          <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+          <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>

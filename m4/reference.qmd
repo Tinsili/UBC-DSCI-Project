@@ -1,0 +1,31 @@
+---
+title: "References"
+---
+
+## Data Source and Reuse
+
+Board of Governors of the Federal Reserve System. (2023). *2022 Survey of Consumer Finances: Full Public Data Set—Main Survey Data* [Data set]. https://www.federalreserve.gov/econres/scf_2022.htm
+
+Board of Governors of the Federal Reserve System. (2024). *Codebook for the 2022 Survey of Consumer Finances*. https://www.federalreserve.gov/econres/files/codebk2022.txt
+
+Board of Governors of the Federal Reserve System. (n.d.). *About the Survey of Consumer Finances*. https://www.federalreserve.gov/econres/aboutscf.htm
+
+Board of Governors of the Federal Reserve System. (n.d.). *Disclaimer: Copyright/trademark*. https://www.federalreserve.gov/disclaimer.htm
+
+**License and attribution:** Federal Reserve Board information is in the public domain unless otherwise indicated; its reuse terms request source credit. This project credits the Board for the SCF data. The Board does not endorse this student analysis.
+
+The original dataset download date recorded in our M1 documentation is October 10, 2026; documentation and reuse terms were checked on December 1, 2026.
+
+## Tools Used
+
+Python, pandas, and NumPy for data preparation and calculations; Altair for chart specifications; Vega, Vega-Lite, and vega-embed for browser rendering; Jupyter notebooks and Positron for authoring; Quarto with the supplied Martini template for the shared website; Git and the course GitHub repository for version control, with GitHub Pages as the intended publishing platform. Sweetviz was used for the M1 exploratory report. ChatGPT assisted with code, English wording, and integration of the shared M4 pages; each member's required AI disclosure is submitted separately.
+
+## Individual Contributions
+
+**Jiaming Bi** prepared Chapter 1's mortgage-exposure analysis, charts, and dashboard connecting acquisition cohorts and age to regular monthly saving.
+
+**Ruihua Shen** prepared Chapter 2's age–income saving analysis, common-income-mix comparison, and dashboard connecting saving to spending status.
+
+**Yixuan Huang** prepared Chapter 3's spending-balance and saving-habit analysis, income-distribution chart, and dashboard connecting saving to IRA/Keogh ownership.
+
+**Frederick Song** prepared Chapter 4's retirement-rating analysis and dashboard connecting to home-acquisition cohorts, and integrated the shared introduction, chapter connections, conclusion, limitations, references, and submission checklist.

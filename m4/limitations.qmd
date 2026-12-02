@@ -1,0 +1,40 @@
+---
+title: "Limitations"
+---
+
+These comparisons support descriptive discussion of family finances, with different populations and calculations across chapters. The restrictions below determine which interpretations are justified and how educators should use the findings.
+
+## A single survey cannot establish causes or life-course changes
+
+The 2022 SCF compares different families at one survey wave; it does not follow these families as they age or acquire homes. Income, health, employment, family structure, and prior wealth can differ across groups. Consequently, the story cannot establish that saving habits or IRA/Keogh ownership cause financial security, that lower spending causes regular saving, or that a recent acquisition causes mortgage exposure; educators should describe associations, not present these comparisons as evidence that one action will produce the displayed outcome. Acquisition cohorts are groups observed in 2022, not a historical trend in the same families.
+
+## The population changes when the housing filter changes
+
+Chapter 1 and Chapter 4's acquisition-cohort comparisons concern **2,971 of the 4,595 public-sample families** with a recorded acquisition year and positive recorded property value. They do not represent every family, renter, or housing arrangement, and the filter does not make the subset identical to all homeowners. Chapter 4 finds smaller ownership gaps in this subset than in all families, demonstrating that changing eligibility changes the comparison; educators should not carry a cohort result over to excluded families or treat it as an effect of homeownership.
+
+## Records, weights, and small groups limit comparisons
+
+The 22,975 records are five imputed versions of 4,595 families, not 22,975 independent households. Chapters 1, 2, and 4 compute weighted estimates within implicates and average them; Chapter 3's supplied figures count imputed records without survey weights, and its income figure removes records above the 95th income percentile. Therefore Chapter 3 describes its retained sample, and its rates and income distributions cannot be presented as directly comparable national estimates alongside the other chapters.
+
+No chapter supplies confidence intervals combining the complex survey design and multiple imputation. Small differences and rank changes are therefore descriptive point estimates, not demonstrated statistically significant differences. In the cohort analyses, missing cells and small groups limit the comparisons available: Chapter 1 suppresses percentages for groups below its minimum, while Chapter 4 marks groups with fewer than 30 families in at least one implicate and retains only available paired estimates. Educators should retain these cues and avoid using a striking small-group estimate to identify a priority population.
+
+## The measures capture different aspects of finances
+
+Regular monthly saving is a reported habit, not the amount saved, emergency reserves, or capacity to absorb a shock; an unchecked regular-saving option does not mean a family never saves. An outstanding first mortgage indicates a remaining balance, not payment burden relative to income, default risk, or whether borrowing was beneficial. IRA/Keogh ownership excludes other retirement arrangements, and the 1–5 retirement-income rating is a subjective assessment of current or expected income rather than an objective readiness test. These measures cannot be combined into a verified financial-security score, and a low rating must not be described as low income.
+
+Income concerns calendar year 2021, spending concerns the year before the 2022 interview, and mortgage balances and retirement responses concern the survey period. They are not a synchronized monthly budget. Chapter 2's common-income-mix calculation uses four broad bands and leaves differences within bands unresolved, so its adjusted ranking is neither a causal estimate nor a complete adjustment for families' circumstances.
+
+## Ethical use: describe circumstances without assigning blame
+
+These are family-level responses represented by one respondent; they do not reveal every household member's perspective or the reasons behind a reported habit or rating. Essential costs, caregiving, health, unstable earnings, and access to financial products are not isolated by these comparisons. Calling non-regular savers undisciplined, assuming that people without an IRA failed to plan, or treating renters as less secure could stigmatize people whose constraints the charts do not explain. Educators should use the story to invite discussion of circumstances and available support, and should ask people about their needs rather than infer them from group membership.
+
+The following comparison guide makes those boundaries part of how the story is used:
+
+| Comparison | Who and what the estimate describes | Appropriate educational use | Inference to avoid |
+| :--- | :--- | :--- | :--- |
+| Chapter 1: mortgage exposure | Weighted shares in the recorded-home subset; some small cohort–age groups suppressed. | Discuss remaining balances alongside age, acquisition cohort, and saving circumstances. | All recent buyers are in financial difficulty, or the findings cover renters. |
+| Chapter 2: regular saving | Weighted shares among all families; a common four-band income mix supplies an alternative descriptive comparison. | Show how group composition can change an age ranking before selecting age-specific examples. | Young age itself causes better saving, or an adjusted percentage predicts an individual's behaviour. |
+| Chapter 3: spending and saving | Unweighted summaries of imputed records; the income plot excludes the highest 5% of income records. | Discuss variation within its sample and ask what constraints may be missing. | Its 22,975 records are independent families, its percentages are weighted national rates, or spending choices establish discipline. |
+| Chapter 4: retirement ratings | Weighted subjective ratings in all families, with cohort comparisons restricted to the recorded-home subset. | Compare eligibility and the full distribution of ratings before discussing perceived retirement adequacy. | IRA ownership causes adequacy, or a low rating identifies objective poverty or an individual's retirement readiness. |
+
+Before reusing a finding, keep its population, calculation, and uncertainty note together. If the intended audience differs from that population, do not reuse the percentage as its benchmark; use it as a question for discussion instead. See the [team answer](index.qmd#conclusion) and [source documentation](reference.qmd).

@@ -1,0 +1,92 @@
+---
+title: "Introduction"
+---
+
+Age can make a household financial story look simple: younger families carry mortgages, middle-aged families save, and older families prepare to rely on retirement income. Yet the same age group contains families with different incomes, spending balances, and retirement accounts, so an age average can hide important differences. Our chapters ask what changes when those comparisons become more specific.
+
+**Story theme:** How do saving behaviour, spending above income, mortgage exposure, and perceived retirement-income adequacy vary across U.S. families? Using the 2022 Survey of Consumer Finances (SCF), we move from housing debt to monthly saving, then spending balance and retirement-income ratings. Each chapter follows a guided explanation before opening into its author's linked dashboard, where readers can explore the next chapter's attribute.
+
+## The Dataset
+
+The SCF is a survey of U.S. families' finances sponsored by the Federal Reserve Board in cooperation with the U.S. Department of the Treasury, with interviews conducted by NORC at the University of Chicago. It supports research on family balance sheets, income, and financial circumstances. We use the **2022 Full Public Data Set**, which contains **4,595 families represented by 22,975 records across five imputed versions**; these records are not separate families. In this story, a family is the survey's primary economic unit, and age refers to the respondent's age at interview. See the [official survey overview](https://www.federalreserve.gov/econres/aboutscf.htm) and [2022 data documentation](https://www.federalreserve.gov/econres/scf_2022.htm).
+
+**Age and income (X14, X5729):** Respondent age and 2021 pre-tax family income provide context for comparisons; the age bands are 18–34, 35–44, 45–54, 55–64, 65–74, and 75+.
+
+**Home acquisition and mortgage balance (X720, X716, X805):** The year of acquiring the current property, its recorded value, and the first-mortgage balance define the housing comparison; an outstanding balance means X805 is greater than zero.
+
+**Saving and spending (X3020, X7510):** Reported regular monthly saving and past-year spending above, about equal to, or below income describe related aspects of cash flow, not a measure of personal discipline.
+
+**Retirement accounts and ratings (X3601, X3023):** IRA/Keogh ownership and a 1–5 rating of current or expected retirement income distinguish account participation from subjective adequacy; ratings 1 or 2 are described as low.
+
+## Dataset Information
+
+**Dataset:** 2022 Survey of Consumer Finances, Full Public Data Set — Main Survey Data.
+
+**Source:** Board of Governors of the Federal Reserve System; interviews by NORC at the University of Chicago.
+
+**URL:** [2022 SCF data and documentation](https://www.federalreserve.gov/econres/scf_2022.htm).
+
+**License:** Public domain unless otherwise indicated; credit the Federal Reserve Board, following its [reuse terms](https://www.federalreserve.gov/disclaimer.htm).
+
+**Date Accessed:** October 10, 2026 (the download date recorded in our M1 data documentation).
+
+**Time Period:** The 2022 survey; income is for calendar year 2021, while spending status concerns the year before interview and acquisition year refers to the current property.
+
+The original file contains 5,473 columns. The table lists **all 24 attributes selected in our M1 notebook**; cardinality means distinct recorded values across the 22,975 public records, including special codes, rather than the number of displayed groups. The official codebook documents the full file and its response codes.
+
+| Attribute Name | Attribute Type | Data Semantics | Cardinality |
+| :--- | :--- | :--- | :---: |
+| **YY1** | Categorical (Nominal) | Public family identifier; links five records for one family. | 4,595 |
+| **Y1** | Categorical (Nominal) | Record identifier; its final digit identifies implicate 1–5. | 22,975 |
+| **X42001** | Quantitative | Survey weight; families represent different numbers of U.S. families. | 20,794 |
+| **X14** | Quantitative | Respondent age in years at interview. | 78 |
+| **X5908** | Quantitative | Respondent year of birth. | 78 |
+| **X7001** | Quantitative | Number of people in the primary economic unit. | 11 |
+| **X100** | Categorical (Nominal) | Spouse/partner inclusion indicator, including not-applicable coding. | 3 |
+| **X701** | Categorical (Nominal) | Housing tenure and ownership arrangement, including special codes. | 9 |
+| **X716** | Quantitative | Recorded current value of the home/land in U.S. dollars. | 1,497 |
+| **X717** | Quantitative | Original cost of the home in U.S. dollars. | 1,329 |
+| **X720** | Quantitative | Year the current property was acquired; zero is not an acquisition year. | 62 |
+| **X804** | Quantitative | First mortgage: amount originally borrowed or refinanced, U.S. dollars. | 820 |
+| **X805** | Quantitative | First mortgage: balance still owed, U.S. dollars. | 860 |
+| **X5729** | Quantitative | 2021 total pre-tax family income; −1 and −9 are special income codes. | 1,913 |
+| **X407** | Categorical (Nominal) | Credit refused or less credit granted in the past twelve months, including not applicable. | 4 |
+| **X409** | Categorical (Nominal) | Did not apply for credit because of expected refusal, including not applicable. | 3 |
+| **X3015** | Categorical (Nominal) | Saving-habit option: does not save and usually spends more than income. | 2 |
+| **X3020** | Categorical (Nominal) | Saving-habit option: puts money aside regularly each month (1 checked; 5 unchecked). | 2 |
+| **X413** | Quantitative | Bank credit-card balance still owed, U.S. dollars; special codes require recoding. | 246 |
+| **X443** | Quantitative | Buy-now-pay-later balance owed, U.S. dollars; special codes require recoding. | 84 |
+| **X7510** | Categorical (Ordinal) | Past-year spending relative to income: above, about equal to, or below. | 3 |
+| **X3014** | Categorical (Ordinal) | Willingness to take financial risk: four ordered responses. | 4 |
+| **X3023** | Categorical (Ordinal) | Current/expected retirement-income rating, from 1 to 5. | 5 |
+| **X3601** | Categorical (Nominal) | Family has IRA/Keogh accounts (1 yes; 5 no); excludes job pensions. | 2 |
+
+The chapters also derive six age bands, five acquisition cohorts (1989 or earlier, 1990–1999, 2000–2009, 2010–2019, and 2020–2022), four income bands, and binary indicators for an outstanding first mortgage and a low retirement-income rating. A percentage point (pp) measures the difference between percentages: 40% minus 30% is 10 pp.
+
+## Impact and Utility
+
+Our audience is **nonprofit financial educators supporting U.S. adults**, familiar with basic saving, borrowing, and retirement concepts but unfamiliar with SCF variables and weights, as identified in our project planning. These descriptive comparisons can help educators choose examples and discussion questions that acknowledge different financial circumstances; they cannot diagnose an individual family's needs.
+
+To guide the reader down the stem of the Martini structure, this story addresses the following questions before opening up to free exploration:
+
+### 1. How does outstanding first-mortgage exposure vary by acquisition cohort and age?
+
+[Chapter 1 — Jiaming Bi](finding-01.html) shows that the weighted mortgage share ranges from 21.0% in the earliest acquisition cohort to 86.6% in the most recent, among 2,971 eligible families. Age differences within cohorts show why acquisition year alone is incomplete; its dashboard connects mortgage exposure to regular monthly saving in Chapter 2.
+
+### 2. Does the apparent age pattern in regular saving survive a common income mix?
+
+[Chapter 2 — Ruihua Shen](finding-02.html) complicates an age-only reading: assigning every age group the same national income-band mix shifts the highest regular-saving point estimate from ages 45–54 to 18–34 (53.1%). This is a descriptive comparison, not the predicted effect of changing income; its dashboard adds spending status to lead into Chapter 3.
+
+### 3. How do saving habits and income distributions differ across spending groups?
+
+[Chapter 3 — Yixuan Huang](finding-03.html) extends the saving comparison to spending relative to income and the income distributions within those groups. Its figures use unweighted imputed-record summaries, so their percentages should be read as within-chapter sample descriptions rather than compared directly with the other chapters' weighted population estimates; its dashboard introduces IRA/Keogh ownership for Chapter 4.
+
+### 4. How do retirement-income ratings vary by age, IRA/Keogh ownership, and acquisition cohort?
+
+[Chapter 4 — Frederick Song](finding-04.html) finds more low retirement-income ratings without IRA/Keogh in every age group, but the ownership gap becomes smaller in the recorded-home subset at every age. Its cohort comparisons and rating-distribution dashboard return to Chapter 1's acquisition groups, showing why an overall gap does not describe every subgroup or the entire rating distribution.
+
+**Begin with [Chapter 1](finding-01.html)** and follow the shared chapter connections through all four chapters. After Chapter 4, return here for the team answer and read the [limitations](limitations.qmd) before using a comparison in educational material.
+
+## Conclusion {#conclusion}
+
+Across U.S. families, saving, spending balance, mortgage exposure, and perceived retirement-income adequacy vary with age and financial circumstances, so educators need to consider income composition and the families included in each comparison rather than treat any single indicator as a complete measure of financial well-being.
