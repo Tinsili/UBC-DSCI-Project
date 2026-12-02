@@ -1,0 +1,66 @@
+---
+title: "Comparing age groups at the same income mix shifts the regular-saving peak from ages 45–54 to 18–34"
+subtitle: "Chapter 2 · Credit Access and Saving Behaviour · Ruihua Shen"
+format:
+  html:
+    embed-resources: true
+---
+
+::: {.transition-callout}
+**From Chapter 1 (Mortgage Exposure) to Chapter 2:** In Chapter 1, among families who acquired their home in 2020–2022, the weighted share carrying an outstanding first mortgage was **94.1%** for ages 18–34 compared with **67.3%** for ages 75 and older. Carrying those same six respondent age bands (`X14`) into day-to-day saving habits reveals a different pattern: younger adults appear to trail middle-aged adults in raw regular saving partly because a larger share of younger families sit in lower income bands—when every age group is compared at the same U.S. income mix, ages 18–34 have the highest adjusted point estimate at **53.1%**.
+:::
+
+::: {.guide-box}
+**How to read this chapter (plain-English guide for financial educators)**
+
+- **Regular monthly saving (`X3020`):** The weighted share of U.S. families who report regularly putting money aside each month. It measures a *reported habit*—not the dollar amount saved, emergency-fund adequacy, or financial discipline—and leaving it unchecked does *not* mean a family never saves.
+- **Income-band mix (`X5729`):** How families in an age group are split across four 2021 pre-tax income bands (*Under $50k*, *$50k–99,999*, *$100k–249,999*, *$250k+*). Zero (`-1`) and masked negative (`-9`) incomes are grouped into *Under $50k*.
+- **Same U.S. income mix (income-adjusted share):** Keeping each age group's actual saving rate within every income band, but weighting the four bands by the U.S. national distribution (**39.9%** Under $50k, **27.5%** $50k–99,999, **23.9%** $100k–249,999, **8.6%** $250k+) so income composition does not mask age differences.
+:::
+
+## 1. Higher-income bands save more regularly—and each age group sits in a different income mix
+
+Each bubble in Figure 2.1 answers two questions at once. Take the small, dark bubble in the top-right corner (`18–34` / `$250k+`): only **3.6%** of ages 18–34 fall into the highest income band (shown by its small circle area, scaled from zero), yet **83.0%** of those families report regular monthly saving (shown by its deep navy fill; *n = 27* families per implicate).
+
+Comparing groups at the same income threshold makes the composition gap clear: **24.6%** of ages 18–34 earn **$100k or more**, compared with **44.6%** of ages 45–54. Because higher-income bands save regularly at much higher shares, raw age averages blend saving behaviour with where each age group sits on the income ladder.
+
+<div id="ch2-chart1" class="chart-container"></div>
+
+*Figure 2.1: Regular monthly saving rises steadily with 2021 pre-tax family income through ages 65–74, whereas ages 75+ peak at $100k–249,999 (53.0%) and drop to 39.7% at $250k+. All 4,595 U.S. families are included, and † with a dashed ring marks the small 18–34 / $250k+ cell (n = 27 families per implicate), which should be read cautiously.*
+
+## 2. Comparing age groups at the same U.S. income mix flips the highest point estimate
+
+Among families with respondents aged 18–34, **45.2%** had income under $50,000, compared with **39.9%** across all U.S. families. To separate age patterns from income differences, we keep each age group's saving rate within each income band and change how much each band counts toward its average—applying the same U.S. national mix across all four bands (39.9% / 27.5% / 23.9% / 8.6%). Using the national mix brings the 18–34 group's estimated regular-saving share from **50.8%** to **53.1%**.
+
+Figure 2.2 pairs two distinct comparisons side by side: the left panel shows which age group reaches the **highest adjusted point estimate** (18–34 at **53.1%**), while the right panel shows which group experiences the **largest shift** under reweighting (75+ at **+4.4 percentage points**).
+
+<div id="ch2-chart2" class="chart-container"></div>
+
+*Figure 2.2: Evaluated at the same U.S. national income mix, ages 18–34 reach the highest adjusted point estimate at 53.1% (+2.3 pp) ahead of ages 45–54 at 49.9% (−4.1 pp), showing that middle-aged families' observed lead (54.1%) partly reflects their higher income mix. Ages 75+ post the largest upward shift (+4.4 pp, from 33.8% to 38.2%) yet remain lowest, showing that income composition does not explain the entire age gap (4,595 U.S. families; descriptive point estimates without uncertainty intervals).*
+
+::: {.transition-callout .forward}
+**From Chapter 2 to Chapter 3 (Spending Balance):** Comparing age groups at the same income mix reshapes the age ranking, yet even within the same age and income band, many families still do not save regularly each month. Chapter 3 extends this comparison by examining how regular saving varies across past-year spending relative to income (`X7510`).
+:::
+
+## Within each age group, how does regular monthly saving vary across income bands and past-year spending status?
+
+Select any respondent age group on the left and use the spending menu above the chart to explore how past-year spending status (`X7510`) relates to regular monthly saving within each income band, bridging directly into **Yixuan Huang's Chapter 3 (Spending Balance and Saving Behavior)**.
+
+::: {.finding-highlight}
+**Default view (all ages combined):** Families spending *below income* report regular monthly saving at the highest share in every income band—for example, in the $50k–99,999 band, **68.5%** save regularly versus **35.2%** spending about equal to income and **22.8%** spending above income. Click individual age rows below to test where that aggregate pattern holds and where small-sample exceptions (`†` with per-implicate `n`) appear.
+:::
+
+<div id="ch2-dashboard" class="dashboard-container"></div>
+
+::: {.method-footnote}
+**Data, Sensitivity & Ethical Note (2022 SCF):** All estimates use the 4,595 U.S. primary economic units, represented by 22,975 records across five multiple-imputation implicates (weighted by `X42001` within each implicate and averaged; no records excluded). Reference periods differ slightly: `X5729` records calendar-year 2021 pre-tax income, while `X7510` reflects spending relative to income over the year preceding the 2022 interview. Sensitivity checks adding a $25k or $150k cutpoint confirm that ages 18–34 remain the highest adjusted point estimate across alternative income binnings, though tiny differences between middle age groups (such as 55–64 at 47.8% vs. 65–74 at 47.8%) can swap order and should not be over-interpreted. Because `X3020` captures only a self-reported monthly habit—not dollar savings, emergency reserves, or room left after essential costs—educators should not equate regular saving with personal discipline or overall financial security.
+:::
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const opts = { renderer: 'svg', actions: false };
+    vegaEmbed('#ch2-chart1', './charts/chapter2_chart1.json', opts);
+    vegaEmbed('#ch2-chart2', './charts/chapter2_chart2.json', opts);
+    vegaEmbed('#ch2-dashboard', './charts/chapter2_dashboard.json', opts);
+  });
+</script>
